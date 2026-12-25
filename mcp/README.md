@@ -1,5 +1,7 @@
 # Sentinel Payment Boundary Tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-terminallylazy-sentinel-recovery-support-005e6a60/badge.svg)](https://www.tensorblock.co/mcp/servers/github-terminallylazy-sentinel-recovery-support-005e6a60)
+
 Read-only stdio MCP server with two deterministic free preflights for public
 payment metadata, one local public quote-request draft preparer, and Sentinel
 Recovery's public service catalog and quote-request contract.
